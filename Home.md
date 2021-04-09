@@ -1,6 +1,13 @@
 # Tuya Protocol DPID Mappings
 
-## DS01C / DS02S
+## DS01C / DS02(S)
+|dpId | Function     | Values                |
+|-----|--------------|-----------------------|
+|0x01 | Dimmer on/off| 0/1                   |
+|0x02 | Dimmer value | 0-1000                |
+|0x03 | Dimmer Min.  | 10-1000               | 
+|0x04 | Dimming type | 0,1,2 # Not used      |
+|0x66 | Dimmer timer | 0-1000 # Not used     |
 
 ## DS03
 |dpId | Function     | Values                |
